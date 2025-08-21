@@ -1,0 +1,14 @@
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\bin\Debug\net9.0\funcaoFun.exe
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\bin\Debug\net9.0\funcaoFun.deps.json
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\bin\Debug\net9.0\funcaoFun.runtimeconfig.json
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\bin\Debug\net9.0\funcaoFun.dll
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\bin\Debug\net9.0\funcaoFun.pdb
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.AssemblyInfoInputs.cache
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.AssemblyInfo.cs
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.csproj.CoreCompileInputs.cache
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.dll
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\refint\funcaoFun.dll
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.pdb
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\funcaoFun.genruntimeconfig.cache
+C:\Users\435459\Estrutura de Dados\Ativdades\funcaoFun\obj\Debug\net9.0\ref\funcaoFun.dll
